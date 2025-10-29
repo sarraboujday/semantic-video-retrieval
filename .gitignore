@@ -1,0 +1,20 @@
+# Keep videos in the repo
+!videos/
+!*.mp4
+
+# Ignore mp4 video files in this repository
+*.mp4
+
+# Keep the videos folder structure (optional)
+videos/
+
+# Ignore generated FAISS index files
+*.faiss
+
+# Jupyter artifacts
+.ipynb_checkpoints/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.swp
